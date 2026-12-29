@@ -15,7 +15,7 @@
       Environment = "QT_QPA_PLATFORM=wayland";
     };
     Install = {
-      WantedBy = ["niri-session.target"];
+      WantedBy = ["graphical-session.target"];
     };
   };
 }

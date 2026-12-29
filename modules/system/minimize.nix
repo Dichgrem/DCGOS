@@ -52,6 +52,7 @@ with lib; {
       systemd-journal-flush.enable = mkForce false;
       systemd-pstore.enable = mkForce false;
     };
+    sockets.systemd-importd.enable = mkForce false;
   };
 
   # Disable xdg autostart

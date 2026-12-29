@@ -13,7 +13,7 @@
       Slice = "session.slice";
     };
     Install = {
-      WantedBy = ["niri-session.target"];
+      WantedBy = ["graphical-session.target"];
     };
   };
 }

@@ -3,7 +3,7 @@ _: {
     enable = true;
     systemd = {
       enable = true;
-      targets = ["niri-session.target"];
+      targets = ["graphical-session.target"];
     };
   };
 }

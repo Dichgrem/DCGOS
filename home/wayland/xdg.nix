@@ -56,15 +56,6 @@
       };
     };
 
-    portal = {
-      enable = true;
-      config = {
-        common = {
-          "org.freedesktop.impl.portal.FileChooser" = "gtk";
-        };
-      };
-    };
-
     userDirs = {
       enable = true;
       createDirectories = false;
