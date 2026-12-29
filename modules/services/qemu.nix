@@ -3,7 +3,8 @@
   lib,
   ...
 }:
-with lib; let
+with lib;
+let
   inherit (import ../../hosts/${hostname}/env.nix) QEMU-VM-Use-Case;
 in {
   config = mkIf QEMU-VM-Use-Case {

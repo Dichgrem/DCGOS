@@ -1,5 +1,4 @@
-{pkgs, ...}:
-let
+{pkgs, ...}: let
   chromiumZh = pkgs.symlinkJoin {
     name = "chromium-zh-CN";
     paths = [pkgs.chromium];
