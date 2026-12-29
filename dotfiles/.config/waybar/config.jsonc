@@ -8,9 +8,7 @@
   "spacing": 8,
   "modules-left": [
     "custom/startmenu",
-    "hyprland/workspaces",
     "niri/workspaces",
-    "sway/workspaces",
   ],
 // "wlr/taskbar"
   "modules-center": [
@@ -54,20 +52,8 @@
     "format-plugged": " {capacity}%",
     "format-icons": ["", "", "", "", ""],
   },
-  "hyprland/workspaces": {
-    "all-outputs": true,
-    "format": "{name}",
-    "on-scroll-down": "hyprctl dispatch workspace e+1 1>/dev/null",
-    "on-scroll-up": "hyprctl dispatch workspace e-1 1>/dev/null",
-    "sort-by-number": true,
-    "active-only": false,
-  },
   "niri/workspaces": {
     "format": "{icon}",
-  },
-  "sway/workspaces": {
-    "all-outputs": true,
-    "format": "{name}",
   },
   "wlr/taskbar": {
       "format": "{icon}",

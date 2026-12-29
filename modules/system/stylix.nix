@@ -48,6 +48,5 @@
       };
     };
     polarity = "dark";
-    targets.nixvim.enable = false;
   };
 }

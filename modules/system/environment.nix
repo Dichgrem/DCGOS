@@ -43,7 +43,7 @@ in {
       gnutar
       libarchive
 
-      # Greeter with ddm
+      # Greeter with greetd
       tuigreet
 
       # System

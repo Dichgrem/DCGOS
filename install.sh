@@ -38,7 +38,7 @@ if [ -z "$hostName" ]; then
   hostName="nixos"
 fi
 
-mkdir hosts/"$hostName"
+mkdir -p hosts/"$hostName"
 cp hosts/example/*.nix hosts/"$hostName"
 sed -i "/^\s*hostname[[:space:]]*=[[:space:]]*\"/s/\"\(.*\)\"/\"$hostName\"/" ./flake.nix
 

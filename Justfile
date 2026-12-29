@@ -32,7 +32,6 @@ username := `whoami`
   ## Set hostname and username in flake.nix
   sed -i "/^\s*hostname[[:space:]]*=[[:space:]]*\"/s/\"\(.*\)\"/\"{{hostname}}\"/" ./flake.nix
   sed -i "/^\s*username[[:space:]]*=[[:space:]]*\"/s/\"\(.*\)\"/\"{{username}}\"/" ./flake.nix
-  git add .
   ## Rebuild the system
   sudo nixos-rebuild switch --flake .#{{hostname}} --show-trace
 
