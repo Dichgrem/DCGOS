@@ -3,10 +3,10 @@
     force = true;
     recursive = true;
     source = pkgs.fetchFromGitHub {
-      hash = "sha256-1yxbLuVcCqgHGS14AecbVL7AQFGC/wbFO7US3Onz/R0=";
+      hash = "sha256-XdML1fVMCDZY2SXGpwiiZzvEwH5Ylt2BAVgWE50JOlc=";
       owner = "gaboolic";
       repo = "rime-frost";
-      tag = "1.0.4";
+      tag = "1.0.6";
     };
   };
 
